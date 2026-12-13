@@ -1,1 +1,12 @@
 /* Uses Obsidian's native theme and command toolbar. */
+.legendarium-font-preview {font-size: 2em; overflow-wrap:anywhere; max-height: 8em; overflow:auto; padding: 12px; border:1px solid var(--background-modifier-border); border-radius:8px; margin-bottom:12px;}
+.legendarium-font-recent {display:flex; flex-wrap:wrap; gap:6px; margin:12px 0;}
+
+.legendarium-font-list {max-height:45vh;overflow-y:auto; margin:10px 0;}
+.legendarium-font-row {display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--background-modifier-border);}
+.legendarium-font-choice {flex:1;min-width:0;height:auto!important;display:block!important;text-align:left;white-space:normal;padding:10px!important;}
+.legendarium-font-sample {font-size:1.5em;overflow-wrap:anywhere;max-height:3em;overflow:hidden;margin-top:5px;}
+.legendarium-font-status {font-size:0.8em;color:var(--text-muted);margin:5px 0;}
+.legendarium-font-star {flex-shrink:0;min-width:40px;}
+
+.legendarium-size-preview {padding:12px; min-height:64px; max-height:35vh; overflow:auto; overflow-wrap:anywhere; border:1px solid var(--background-modifier-border); border-radius:8px; margin:12px 0;}
